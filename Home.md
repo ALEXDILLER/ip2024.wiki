@@ -1,1 +1,1 @@
-Welcome to the ip2024 wiki!
+https://alexdiller.github.io/ip2024/lab/journal.html
